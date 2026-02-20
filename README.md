@@ -166,4 +166,10 @@ Este projeto demonstra:
 
 ------------------------------------------------------------------------
 
+## CI
+
+-   O projeto possui pipeline no GitHub Actions que executa os testes automaticamente em push e pull request.
+
+
+------------------------------------------------------------------------
 Desenvolvido como parte de avaliação técnica em automação de testes.
